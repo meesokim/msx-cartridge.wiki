@@ -1,0 +1,1 @@
+MSX is my favorite old-school computer. It was not just a game machine for me. It was the amazing super computer at that time. 
